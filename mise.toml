@@ -21,6 +21,7 @@ dotfiles.default_mode = "symlink"
 "brew:iperf3" = "latest"
 "brew:libheif" = "latest"
 "brew:mise" = "latest"
+"brew:renovate" = "latest"
 "brew:tig" = "latest"
 "brew:zsh-autosuggestions" = "latest"
 "brew:zsh-completions" = "latest"
@@ -37,6 +38,10 @@ dotfiles.default_mode = "symlink"
 
 # packages/codex
 "~/.codex/AGENTS.md" = { source = "packages/codex/AGENTS.md", mode = "symlink" }
+
+# skills
+"~/.agents/skills/renovate-check" = { source = "skills/renovate-check", mode = "symlink" }
+"~/.claude/skills/renovate-check" = { source = "skills/renovate-check", mode = "symlink" }
 
 # packages/git
 "~/.config/git/config" = { source = "packages/git/config", mode = "symlink" }
