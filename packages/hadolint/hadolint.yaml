@@ -1,0 +1,2 @@
+# Keep Hadolint's built-in rules and severities.
+ignored: []
